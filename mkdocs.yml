@@ -1,0 +1,63 @@
+site_name: English Learning Guide
+site_description: A systematic, production-grade guide to English mastery based on SLA principles.
+site_author: Automation Architect
+repo_name: english-learning-guide
+repo_url: https://github.com/USERNAME/english-learning-guide
+edit_uri: edit/main/docs/
+
+theme:
+  name: material
+  language: en
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  features:
+    - navigation.instant
+    - navigation.tracking
+    - navigation.tabs
+    - navigation.sections
+    - navigation.expand
+    - navigation.top
+    - toc.integrate
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+  icon:
+    repo: fontawesome/brands/github
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - attr_list
+  - md_in_html
+
+nav:
+  - Home: index.md
+  - Concept & Philosophy: 01-concept/README.md
+  - Prerequisites: 02-prerequisites/README.md
+  - Deep Dive: 03-deep-dive/README.md
+  - Tutorial:
+    - Phonics: 04-tutorial/01-phonics.md
+    - Input (Listening): 04-tutorial/02-input-listening.md
+    - Input (Reading): 04-tutorial/03-input-reading.md
+  - Optimization: 05-optimization/README.md
+  - Error Reference: 06-error-reference/README.md
